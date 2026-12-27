@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" width="100%" alt="Super Intelligence Engineer Roadmap: a road with 11 numbered stages that ends at a map pin"></p>
+<p align="center"><a href="https://sunilmehta.si/roadmap.pdf"><img src="assets/banner.jpg" width="100%" alt="How to become a Super Intelligence Engineer: 11 stages along a sunrise, from Orientation to Career. Free PDF, free courses, one project each."></a></p>
 
 <p align="center">
   <a href="https://sunilmehta.si/roadmap.pdf"><b>Get the PDF</b></a> ·
